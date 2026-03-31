@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Inkwell Cookbook</title>
+    <style>
+        /* Ink & Parchment Aesthetic */
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: #f4f1ea; /* Parchment color */
+            background-image: radial-gradient(#dcd7c9 1px, transparent 1px);
+            background-size: 20px 20px; /* Subtle paper texture */
+            color: #1a1a1a; /* Deep ink black */
+            margin: 0;
+            padding: 20px;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 3px double #1a1a1a;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+        }
+
+        h1 {
+            font-variant: small-caps;
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px #dcd7c9;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* The "Hand-Drawn" Card */
+        .recipe-card {
+            background: #fffdf9;
+            padding: 40px;
+            margin-bottom: 60px;
+            position: relative;
+            /* Irregular border to look like ink on paper */
+            border: 2px solid #1a1a1a;
+            border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+            box-shadow: 5px 5px 0px #1a1a1a;
+        }
+
+        .recipe-card::before {
+            content: "✒";
+            position: absolute;
+            top: -20px;
+            right: 30px;
+            font-size: 2rem;
+            background: #f4f1ea;
+            padding: 0 10px;
+        }
+
+        h2 {
+            font-style: italic;
+            border-bottom: 1px solid #1a1a1a;
+            display: inline-block;
+            margin-top: 0;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            display: block;
+            color: #444;
+        }
+
+        h3 {
+            text-decoration: underline;
+            margin-top: 30px;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Custom horizontal rule (Ink flourish) */
+        .divider {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.5rem;
+            color: #1a1a1a;
+        }
+
+        /* Handwritten feel for instructions */
+        .instructions {
+            font-family: 'Palatino', 'Book Antiqua', serif;
+        }
+
+        /* Hover effect - "Inky" glow */
+        .recipe-card:hover {
+            box-shadow: 8px 8px 0px #333;
+            transform: translate(-2px, -2px);
+            transition: all 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>The Inkwell Cookbook</h1>
+    <p>Hand-pressed recipes for the discerning palate</p>
+</header>
+
+<div class="container">
+
+    <article class="recipe-card">
+        <span class="meta">Entry No. 01 — Pasta</span>
+        <h2>Midnight Aglio e Olio</h2>
+        <p><em>A simple, pungent dish for late-night inspiration.</em></p>
+        
+        <h3>The Provisions</h3>
+        <ul>
+            <li>Dried Spaghetti (handful per person)</li>
+            <li>Six cloves of Garlic, sliced paper-thin</li>
+            <li>Dark pressed Olive Oil</li>
+            <li>Crushed Red Pepper (for the heat)</li>
+            <li>Parsley, bruised and chopped</li>
+        </ul>
+
+        <h3>The Method</h3>
+        <div class="instructions">
+            <ol>
+                <li>Boil the pasta in water as salty as the sea.</li>
+                <li>In a cold pan, combine oil and garlic. Turn the flame to a low simmer until the garlic turns the color of old parchment.</li>
+                <li>Add the pepper flakes. Let the oil stain red.</li>
+                <li>Toss the pasta into the oil with a splash of the starchy water. Emulsify until glossy.</li>
+            </ol>
+        </div>
+    </article>
+
+    <div class="divider">❦ ❦ ❦</div>
+
+    <article class="recipe-card">
+        <span class="meta">Entry No. 02 — Morning</span>
+        <h2>Honey & Inkberry Oats</h2>
+        
+        <h3>The Provisions</h3>
+        <ul>
+            <li>Steel-cut Oats</li>
+            <li>Whole Milk or Cream</li>
+            <li>Wild Honey</li>
+            <li>Blackberries (the "Ink")</li>
+        </ul>
+
+        <h3>The Method</h3>
+        <div class="instructions">
+            <ol>
+                <li>Cook oats low and slow until thick.</li>
+                <li>Swirl in
